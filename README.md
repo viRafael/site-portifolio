@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfólio de Rafael Vieira
 
-## Getting Started
+Site pessoal em português e inglês, feito com Next.js 16 (App Router), React 19 e TypeScript. Sem biblioteca de UI: o visual é CSS próprio em `src/app/globals.css`.
 
-First, run the development server:
+## Rodando
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Script              | O que faz                                   |
+| ------------------- | ------------------------------------------- |
+| `npm run dev`       | servidor de desenvolvimento                 |
+| `npm run build`     | build de produção                           |
+| `npm run lint`      | ESLint                                      |
+| `npm run typecheck` | gera os tipos de rota e roda `tsc --noEmit` |
+| `npm test`          | testes do conteúdo (Vitest)                 |
+| `npm run format`    | Prettier                                    |
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O CI (`.github/workflows/ci.yml`) roda lint, typecheck, testes e build a cada push e pull request.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Estrutura
 
-## Learn More
+```
+src/
+  app/
+    [lang]/            rotas /pt e /en (layout, página, imagem OG, apple-icon)
+    globals.css        tokens e estilos
+    robots.ts, sitemap.ts
+  components/          Sidebar, ExperienceEntry, ProjectCard, Tags, RichText, Effects
+  content/             textos tipados (pt.ts, en.ts), site.ts e types.ts
+  proxy.ts             redireciona / para /pt ou /en pelo Accept-Language
+tests/                 testes do conteúdo
+public/                favicon e currículos em PDF
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Editando o conteúdo
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Todo o texto fica em `src/content/pt.ts` e `src/content/en.ts`. Para adicionar um projeto, acrescente um objeto em `projects.items` nos dois arquivos, com o mesmo `id`. Nas descrições use `**negrito**`, `*itálico*` e `[texto](link)`. O teste em `tests/content.test.ts` confere ids únicos, URLs válidas e paridade entre os idiomas.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Nome, e-mail, domínio e redes ficam em `src/content/site.ts`.
 
-## Deploy on Vercel
+## Publicação
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+O projeto está pronto para a Vercel. O domínio usado nos metadados, no sitemap e no JSON-LD vem de `site.url`, em `src/content/site.ts`.
