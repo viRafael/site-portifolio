@@ -242,21 +242,6 @@ nav {
   color: #0f1117;
 }
 
-.email-line {
-  margin-top: 12px;
-  font-size: 13px;
-  color: var(--muted);
-}
-.email-line a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-color: var(--dim);
-}
-.email-line a:hover {
-  color: var(--orange);
-  text-decoration-color: var(--orange);
-}
-
 /* ── Redes e idioma ── */
 .left-bottom {
   display: flex;

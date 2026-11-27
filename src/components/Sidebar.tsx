@@ -44,9 +44,6 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
             {sidebar.emailLabel}
           </a>
         </div>
-        <p className="email-line">
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-        </p>
         <div className="social-row">
           <ul className="socials" aria-label={ui.socialLabel}>
             <li>
