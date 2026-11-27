@@ -17,7 +17,10 @@ export function ProjectCard({ project, labels }: { project: Project; labels: Lab
             <a href={project.href} target="_blank" rel="noopener noreferrer" className="title-link">
               {project.name}
               <ExternalIcon />
-              <span className="sr-only"> ({labels.viewSource}, {labels.newTab})</span>
+              <span className="sr-only">
+                {" "}
+                ({labels.viewSource}, {labels.newTab})
+              </span>
             </a>
           ) : (
             project.name

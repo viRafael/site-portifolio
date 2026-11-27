@@ -5,8 +5,7 @@ export const en: Dictionary = {
     title: "Rafael Vieira | NestJS Back-end Developer, UFBA, Salvador",
     description:
       "Back-end developer in Salvador, Brazil, and Information Systems student at UFBA. APIs with NestJS and TypeScript. Researcher at Aries Lab (PIBIC/CNPq) and author of AriesLinter (SBES 2025).",
-    shortDescription:
-      "Back-end developer in NestJS and TypeScript. UFBA, Salvador, Brazil.",
+    shortDescription: "Back-end developer in NestJS and TypeScript. UFBA, Salvador, Brazil.",
     siteName: "Rafael Vieira",
     keywords: [
       "Rafael Vieira",
@@ -34,8 +33,7 @@ export const en: Dictionary = {
   },
   sidebar: {
     role: "Back-end developer",
-    tagline:
-      "I build back-ends in NestJS and research how to test the code I write better.",
+    tagline: "I build back-ends in NestJS and research how to test the code I write better.",
     summary:
       "Information Systems student at UFBA, in Salvador, Brazil. Commercial director at TITAN, a student-run computer engineering consultancy.",
     resume: { label: "Download resume", href: "/curriculo-ingles.pdf" },
@@ -164,11 +162,7 @@ export const en: Dictionary = {
         private: true,
         description:
           "SaaS built at TITAN that uses AI APIs to automate tax analysis and obligations. Back-end in NestJS and TypeScript, organized in modules.",
-        tags: [
-          { label: "NestJS", primary: true },
-          { label: "TypeScript" },
-          { label: "AI APIs" },
-        ],
+        tags: [{ label: "NestJS", primary: true }, { label: "TypeScript" }, { label: "AI APIs" }],
       },
       {
         id: "erp",

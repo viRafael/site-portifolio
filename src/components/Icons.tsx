@@ -20,7 +20,16 @@ export function LinkedInIcon({ size = 20 }: IconProps) {
 
 export function MailIcon({ size = 20 }: IconProps) {
   return (
-    <svg {...base} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+    <svg
+      {...base}
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+    >
       <rect x="2" y="4" width="20" height="16" rx="2" />
       <path d="M2 7l10 7 10-7" />
     </svg>
@@ -29,7 +38,16 @@ export function MailIcon({ size = 20 }: IconProps) {
 
 export function ExternalIcon({ size = 13 }: IconProps) {
   return (
-    <svg {...base} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+    <svg
+      {...base}
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+    >
       <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
       <polyline points="15 3 21 3 21 9" />
       <line x1="10" y1="14" x2="21" y2="3" />
@@ -39,7 +57,17 @@ export function ExternalIcon({ size = 13 }: IconProps) {
 
 export function DownloadIcon({ size = 14 }: IconProps) {
   return (
-    <svg {...base} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <svg
+      {...base}
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
       <path d="M12 3v12" />
       <path d="M7 11l5 5 5-5" />
       <path d="M4 21h16" />

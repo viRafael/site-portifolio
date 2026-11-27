@@ -27,7 +27,12 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
         </nav>
 
         <div className="cta-row">
-          <a className="cta primary" href={sidebar.resume.href} target="_blank" rel="noopener noreferrer">
+          <a
+            className="cta primary"
+            href={sidebar.resume.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <DownloadIcon />
             {sidebar.resume.label}
             <span className="sr-only"> (PDF, {ui.opensInNewTab})</span>
@@ -45,12 +50,22 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
       <div className="left-bottom">
         <ul className="socials" aria-label={ui.socialLabel}>
           <li>
-            <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label={`GitHub (${ui.opensInNewTab})`}>
+            <a
+              href={site.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`GitHub (${ui.opensInNewTab})`}
+            >
               <GitHubIcon />
             </a>
           </li>
           <li>
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label={`LinkedIn (${ui.opensInNewTab})`}>
+            <a
+              href={site.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`LinkedIn (${ui.opensInNewTab})`}
+            >
               <LinkedInIcon />
             </a>
           </li>
@@ -60,7 +75,12 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
             </a>
           </li>
         </ul>
-        <Link className="lang-switch" href={ui.languageSwitch.href} hrefLang={ui.languageSwitch.text.toLowerCase()} aria-label={ui.languageSwitch.label}>
+        <Link
+          className="lang-switch"
+          href={ui.languageSwitch.href}
+          hrefLang={ui.languageSwitch.text.toLowerCase()}
+          aria-label={ui.languageSwitch.label}
+        >
           {ui.languageSwitch.text}
         </Link>
       </div>

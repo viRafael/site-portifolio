@@ -5,8 +5,7 @@ export const pt: Dictionary = {
     title: "Rafael Vieira | Desenvolvedor back-end NestJS, UFBA, Salvador",
     description:
       "Desenvolvedor back-end em Salvador (BA) e estudante de Sistemas de Informação na UFBA. APIs com NestJS e TypeScript. Pesquisador no Aries Lab (PIBIC/CNPq), autor do AriesLinter (SBES 2025).",
-    shortDescription:
-      "Desenvolvedor back-end em NestJS e TypeScript. UFBA, Salvador (BA).",
+    shortDescription: "Desenvolvedor back-end em NestJS e TypeScript. UFBA, Salvador (BA).",
     siteName: "Rafael Vieira",
     keywords: [
       "Rafael Vieira",
@@ -34,8 +33,7 @@ export const pt: Dictionary = {
   },
   sidebar: {
     role: "Desenvolvedor back-end",
-    tagline:
-      "Desenvolvo back-ends em NestJS e pesquiso como testar melhor o código que escrevo.",
+    tagline: "Desenvolvo back-ends em NestJS e pesquiso como testar melhor o código que escrevo.",
     summary:
       "Estudante de Sistemas de Informação na UFBA, em Salvador. Diretor comercial da TITAN, empresa júnior de Engenharia da Computação.",
     resume: { label: "Baixar currículo", href: "/curriculo-portugues.pdf" },

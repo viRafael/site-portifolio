@@ -12,7 +12,12 @@ export function RichText({ text, newTabLabel }: { text: string; newTabLabel?: st
         const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);
         if (link) {
           const [, label, href] = link;
-          if (href.startsWith("#")) return <a key={i} href={href}>{label}</a>;
+          if (href.startsWith("#"))
+            return (
+              <a key={i} href={href}>
+                {label}
+              </a>
+            );
           return (
             <a key={i} href={href} target="_blank" rel="noopener noreferrer">
               {label}

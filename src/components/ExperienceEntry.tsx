@@ -15,7 +15,13 @@ export function ExperienceEntry({ item, newTabLabel }: { item: Experience; newTa
         <h3 className="entry-title">
           {item.role}
           {item.organizationHref && (
-            <a className="ext" href={item.organizationHref} target="_blank" rel="noopener noreferrer" aria-label={`${item.organization.split(" · ")[0]} (${newTabLabel})`}>
+            <a
+              className="ext"
+              href={item.organizationHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${item.organization.split(" · ")[0]} (${newTabLabel})`}
+            >
               <ExternalIcon />
             </a>
           )}
