@@ -15,3 +15,4 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - O laranja (`--orange`) é o único acento. Todo texto precisa de contraste mínimo de 4,5:1. Veja `DESIGN.md`.
 - Antes de concluir uma mudança, rode `npm run lint`, `npm run typecheck`, `npm test` e `npm run build`.
 - Rotas ficam em `src/app/[lang]`. O layout raiz é o de `[lang]`.
+- Contexto, decisões do dono e pendências: leia `CONTEXT.md` antes de mudar conteúdo ou posicionamento.
