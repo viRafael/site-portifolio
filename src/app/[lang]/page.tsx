@@ -5,6 +5,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { RichText } from "@/components/RichText";
 import { Sidebar } from "@/components/Sidebar";
 import { getDictionary } from "@/content";
+import { site } from "@/content/site";
 import { hasLocale } from "@/content/types";
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
@@ -19,8 +20,34 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
     viewSource: ui.viewSource,
   };
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: site.name,
+    jobTitle: sidebar.role,
+    url: `${site.url}/${lang}`,
+    email: `mailto:${site.email}`,
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: "Universidade Federal da Bahia",
+      url: "https://www.ufba.br",
+    },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: site.city,
+      addressRegion: site.region,
+      addressCountry: "BR",
+    },
+    knowsAbout: ["NestJS", "TypeScript", "Node.js", "Prisma", "Docker", "Software Engineering"],
+    sameAs: [site.github, site.linkedin],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
+      />
       <a className="skip-link" href="#conteudo">
         {ui.skipToContent}
       </a>
