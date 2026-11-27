@@ -404,9 +404,8 @@ section {
 }
 
 .entry.featured {
-  background: var(--surface);
-  border-color: var(--border);
-  border-left: 2px solid var(--orange);
+  background: linear-gradient(var(--orange-bg), var(--orange-bg)), var(--surface);
+  border-color: rgba(255, 72, 0, 0.4);
 }
 
 .entry-date {
