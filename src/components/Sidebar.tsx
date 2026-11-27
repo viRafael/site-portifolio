@@ -39,10 +39,6 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
             {sidebar.resume.label}
             <span className="sr-only"> (PDF, {ui.opensInNewTab})</span>
           </a>
-          <a className="cta" href={`mailto:${site.email}`}>
-            <MailIcon size={14} />
-            {sidebar.emailLabel}
-          </a>
         </div>
         <div className="social-row">
           <ul className="socials" aria-label={ui.socialLabel}>

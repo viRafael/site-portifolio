@@ -38,7 +38,6 @@ export const en: Dictionary = {
     summary:
       "Information Systems student at UFBA, in Salvador, Brazil. Commercial director at TITAN, a student-run computer engineering consultancy.",
     resume: { label: "Download resume", href: "/curriculo-ingles.pdf" },
-    emailLabel: "Get in touch",
   },
   nav: [
     { id: "sobre", label: "About" },

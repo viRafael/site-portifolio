@@ -38,7 +38,6 @@ export const pt: Dictionary = {
     summary:
       "Estudante de Sistemas de Informação na UFBA, em Salvador. Diretor comercial da TITAN, empresa júnior de Engenharia da Computação.",
     resume: { label: "Baixar currículo", href: "/curriculo-portugues.pdf" },
-    emailLabel: "Falar comigo",
   },
   nav: [
     { id: "sobre", label: "Sobre" },

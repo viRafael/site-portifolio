@@ -55,7 +55,6 @@ export type Dictionary = {
     tagline: string;
     summary: string;
     resume: { label: string; href: string };
-    emailLabel: string;
   };
   nav: { id: "sobre" | "experiencia" | "projetos"; label: string }[];
   about: {
