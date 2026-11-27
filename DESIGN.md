@@ -4,15 +4,15 @@ Tema escuro, duas colunas: lateral fixa com identidade e navegação, coluna de 
 
 ## Cores
 
-| Token       | Valor     | Uso                                             | Contraste sobre `--bg` |
-| ----------- | --------- | ----------------------------------------------- | ---------------------- |
-| `--bg`      | `#0f1117` | fundo                                           | n/a                    |
-| `--heading` | `#e2e8f0` | títulos                                         | 15,3:1                 |
-| `--text`    | `#cdd6f4` | texto base                                      | 12:1                   |
-| `--body`    | `#a8b0c8` | parágrafos                                      | 8,7:1                  |
-| `--muted`   | `#9aa2bb` | texto secundário                                | 7,4:1                  |
-| `--dim`     | `#8a92ab` | datas e notas                                   | 6,1:1                  |
-| `--orange`  | `#FF4800` | único acento: cargo, item ativo, CTA, destaques | 5,5:1                  |
+| Token       | Valor     | Uso                                         | Contraste sobre `--bg` |
+| ----------- | --------- | ------------------------------------------- | ---------------------- |
+| `--bg`      | `#0f1117` | fundo                                       | n/a                    |
+| `--heading` | `#e2e8f0` | títulos                                     | 15,3:1                 |
+| `--text`    | `#cdd6f4` | texto base                                  | 12:1                   |
+| `--body`    | `#a8b0c8` | parágrafos                                  | 8,7:1                  |
+| `--muted`   | `#9aa2bb` | texto secundário                            | 7,4:1                  |
+| `--dim`     | `#8a92ab` | datas e notas                               | 6,1:1                  |
+| `--orange`  | `#FF4800` | único acento: cargo, item ativo e destaques | 5,5:1                  |
 
 Regra: o laranja é o único acento. Não usar outra cor de destaque. Todo texto precisa de pelo menos 4,5:1.
 

@@ -48,7 +48,7 @@ export const pt: Dictionary = {
     title: "Sobre",
     paragraphs: [
       "Sou estudante de Sistemas de Informação na [UFBA](https://www.ufba.br) e desenvolvedor full-stack, com foco em **NestJS, Node.js e TypeScript** no back-end. Trabalho principalmente no servidor (APIs RESTful, filas assíncronas, integração com serviços externos) e entrego a interface em React e Next.js quando o projeto exige.",
-      "Na pesquisa, integro o **Aries Lab** com bolsa PIBIC/CNPq. Lá desenvolvi o [AriesLinter](#projetos), ferramenta de análise estática que detecta test smells em Java, apresentada no **SBES 2025**, com menção honrosa no SBES 2026. Também estudo IA e LLMs e uso essas ferramentas no desenvolvimento do dia a dia.",
+      "Na pesquisa, integro o **Aries Lab** com bolsa PIBIC/CNPq. Lá desenvolvi o [AriesLinter](#projetos), ferramenta de análise estática que detecta test smells em Java, apresentada no **SBES 2025**, com menção honrosa no CTIC. Também estudo IA e LLMs e uso essas ferramentas no desenvolvimento do dia a dia.",
       "Na [TITAN](#experiencia), empresa júnior (uma empresa gerida por estudantes, com clientes), atuo em paralelo como desenvolvedor back-end de um SaaS e como diretor comercial. Essa combinação de código e gestão me ensinou a entender o problema do cliente antes de abrir o editor.",
     ],
   },
@@ -97,7 +97,7 @@ export const pt: Dictionary = {
         badge: "CNPq · PIBIC",
         organization: "Aries Lab · UFBA",
         description:
-          "Desenvolvo, com pesquisadores de mestrado e doutorado, ferramentas de análise estática de código. Principal entrega: o AriesLinter, linter em tempo real que detecta test smells em Java. O artigo foi apresentado no **SBES 2025**, com menção honrosa no SBES 2026, e o artefato está publicado no Zenodo.",
+          "Desenvolvo, com pesquisadores de mestrado e doutorado, ferramentas de análise estática de código. Principal entrega: o AriesLinter, linter em tempo real que detecta test smells em Java. O artigo foi apresentado no **SBES 2025**, com menção honrosa no CTIC, e o artefato está publicado no Zenodo.",
         tags: [
           { label: "Java", primary: true },
           { label: "Análise estática" },

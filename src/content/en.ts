@@ -48,7 +48,7 @@ export const en: Dictionary = {
     title: "About",
     paragraphs: [
       "I am an Information Systems student at [UFBA](https://www.ufba.br) and a full-stack developer focused on **NestJS, Node.js and TypeScript** on the back-end. I work mostly on the server (RESTful APIs, asynchronous queues, third-party integrations) and ship the React and Next.js interface when a project needs it.",
-      "In research, I am part of **Aries Lab** on a PIBIC/CNPq scholarship. There I built [AriesLinter](#projetos), a static analysis tool that detects test smells in Java, presented at **SBES 2025**, with an honorable mention at SBES 2026. I also study AI and LLMs and use them in my daily development.",
+      "In research, I am part of **Aries Lab** on a PIBIC/CNPq scholarship. There I built [AriesLinter](#projetos), a static analysis tool that detects test smells in Java, presented at **SBES 2025**, with an honorable mention at CTIC. I also study AI and LLMs and use them in my daily development.",
       "At [TITAN](#experiencia), a junior enterprise (a company run by students, with clients), I work both as the back-end developer of a SaaS and as commercial director. Mixing code and management taught me to understand the client's problem before opening the editor.",
     ],
   },
@@ -97,7 +97,7 @@ export const en: Dictionary = {
         badge: "CNPq · PIBIC",
         organization: "Aries Lab · UFBA",
         description:
-          "With master's and PhD researchers, I build static code analysis tools. Main deliverable: AriesLinter, a real-time linter that detects test smells in Java. The paper was presented at **SBES 2025**, with an honorable mention at SBES 2026, and the artifact is published on Zenodo.",
+          "With master's and PhD researchers, I build static code analysis tools. Main deliverable: AriesLinter, a real-time linter that detects test smells in Java. The paper was presented at **SBES 2025**, with an honorable mention at CTIC, and the artifact is published on Zenodo.",
         tags: [
           { label: "Java", primary: true },
           { label: "Static analysis" },
