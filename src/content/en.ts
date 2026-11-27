@@ -2,13 +2,14 @@ import type { Dictionary } from "./types";
 
 export const en: Dictionary = {
   meta: {
-    title: "Rafael Vieira | NestJS Back-end Developer, UFBA, Salvador",
+    title: "Rafael Vieira | NestJS Full-stack Developer, UFBA, Salvador",
     description:
-      "Back-end developer in Salvador, Brazil, and Information Systems student at UFBA. APIs with NestJS and TypeScript. Researcher at Aries Lab (PIBIC/CNPq) and author of AriesLinter (SBES 2025).",
-    shortDescription: "Back-end developer in NestJS and TypeScript. UFBA, Salvador, Brazil.",
+      "Full-stack developer in Salvador, Brazil, and Information Systems student at UFBA. APIs with NestJS and TypeScript. Researcher at Aries Lab (PIBIC/CNPq) and author of AriesLinter (SBES 2025).",
+    shortDescription: "Full-stack developer with NestJS and TypeScript. UFBA, Salvador, Brazil.",
     siteName: "Rafael Vieira",
     keywords: [
       "Rafael Vieira",
+      "full-stack developer",
       "back-end developer",
       "NestJS",
       "TypeScript",
@@ -28,11 +29,11 @@ export const en: Dictionary = {
     socialLabel: "Contact and profiles",
     opensInNewTab: "opens in a new tab",
     privateProject: "Private",
-    viewSource: "View source on GitHub",
+    viewSource: "open project",
     languageSwitch: { label: "Mudar para português", href: "/pt", text: "PT" },
   },
   sidebar: {
-    role: "Back-end developer",
+    role: "Full-stack developer",
     tagline: "I build back-ends in NestJS and research how to test the code I write better.",
     summary:
       "Information Systems student at UFBA, in Salvador, Brazil. Commercial director at TITAN, a student-run computer engineering consultancy.",
@@ -47,14 +48,14 @@ export const en: Dictionary = {
   about: {
     title: "About",
     paragraphs: [
-      "I am an Information Systems student at [UFBA](https://www.ufba.br) and a back-end developer focused on **NestJS, Node.js and TypeScript**. I work mostly on the server (RESTful APIs, asynchronous queues, third-party integrations) and also ship the React interface when a project needs it.",
+      "I am an Information Systems student at [UFBA](https://www.ufba.br) and a full-stack developer focused on **NestJS, Node.js and TypeScript** on the back-end. I work mostly on the server (RESTful APIs, asynchronous queues, third-party integrations) and ship the React and Next.js interface when a project needs it.",
       "In research, I am part of **Aries Lab** on a PIBIC/CNPq scholarship. There I built [AriesLinter](#projetos), a static analysis tool that detects test smells in Java, presented at **SBES 2025**, with an honorable mention at SBES 2026. I also study AI and LLMs and use them in my daily development.",
       "At [TITAN](#experiencia), a junior enterprise (a company run by students, with clients), I work both as the back-end developer of a SaaS and as commercial director. Mixing code and management taught me to understand the client's problem before opening the editor.",
     ],
     stats: [
       { value: "SBES 2025", label: "paper published and presented" },
       { value: "17", label: "test smell rules in AriesLinter" },
-      { value: "60+", label: "leads captured in the funnel in 2026" },
+      { value: "3h → 3min", label: "active prospecting in the TITAN ERP" },
     ],
   },
   experience: {
@@ -69,7 +70,7 @@ export const en: Dictionary = {
         organization: "TITAN · Junior enterprise of Computer Engineering at UFBA",
         organizationHref: "https://titanjr.com.br",
         description:
-          "I build the back-end of **NeoTributarIA**, a tax automation SaaS integrated with AI APIs, using Node.js, NestJS and TypeScript. I also built the commercial board's internal ERP (lead management, client portfolio and follow-up calendar), which replaced spreadsheets and gave the sales team a real-time view of the funnel.",
+          "I build the back-end of **NeoTributarIA**, a tax automation SaaS integrated with AI APIs, using Node.js, NestJS and TypeScript. I also built the commercial board's internal ERP (lead management, client portfolio and follow-up calendar), which replaced spreadsheets, cut active prospecting from about 3 hours to 3 minutes and shortened the weekly meeting from 1h30 to 30 minutes without losing information.",
         tags: [
           { label: "NestJS", primary: true },
           { label: "Node.js" },
@@ -86,7 +87,7 @@ export const en: Dictionary = {
         organizationHref: "https://titanjr.com.br",
         trajectory: "Path: Consultant → Manager → Commercial Director",
         description:
-          "I lead the commercial area of the junior enterprise. I redesigned the sales funnel and its diagnosis and closing stages, introduced a referral system and active prospecting, and led the redesign of the visual identity and internal processes. Result: a record of more than 60 leads captured in the funnel in 2026.",
+          "I lead the commercial area of the junior enterprise. I redesigned the sales funnel and its diagnosis and closing stages, introduced a referral system and active prospecting, and led the redesign of the visual identity and internal processes.",
         tags: [
           { label: "Team leadership", primary: true },
           { label: "Sales management" },
@@ -145,13 +146,14 @@ export const en: Dictionary = {
         id: "panorama",
         year: "2025",
         name: "Panorama Marcos",
-        private: true,
+        href: "https://panorama.eduardofontana.dev/",
         description:
-          "Subscription-based financial market SaaS: tick-by-tick quotes over WebSocket, investor chat, an AI-generated daily summary and an economic calendar. A Go microservice with Redis handles the real-time data, and the front-end runs on Next.js 16.",
+          "Subscription-based financial market SaaS: tick-by-tick quotes over WebSocket, investor chat, an AI-generated daily summary and an economic calendar. In a team of 3 developers, I was responsible for every front: the Go microservice with Redis for real-time data, the NestJS back-end and the Next.js 16 front-end.",
         tags: [
           { label: "Go", primary: true },
           { label: "WebSocket" },
           { label: "Redis" },
+          { label: "NestJS" },
           { label: "Next.js" },
         ],
       },
@@ -159,7 +161,7 @@ export const en: Dictionary = {
         id: "neotributaria",
         year: "2025",
         name: "NeoTributarIA",
-        private: true,
+        href: "https://neotributaria.com.br/",
         description:
           "SaaS built at TITAN that uses AI APIs to automate tax analysis and obligations. Back-end in NestJS and TypeScript, organized in modules.",
         tags: [{ label: "NestJS", primary: true }, { label: "TypeScript" }, { label: "AI APIs" }],
@@ -170,7 +172,7 @@ export const en: Dictionary = {
         name: "TITAN Commercial ERP",
         private: true,
         description:
-          "Internal system of TITAN's commercial board. It replaced spreadsheets with a visual lead funnel, client portfolio, follow-up calendar and real-time dashboards, and the team uses it every day.",
+          "Internal system of TITAN's commercial board. It replaced spreadsheets with a visual lead funnel, client portfolio, follow-up calendar and real-time dashboards, and the team uses it every day. Active prospecting and lead generation, once done by hand in about 3 hours, now take 3 minutes. The weekly meeting, once confusing and 1h30 long, now takes 30 minutes without losing information.",
         tags: [
           { label: "React", primary: true },
           { label: "NestJS" },

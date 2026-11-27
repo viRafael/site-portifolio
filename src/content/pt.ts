@@ -2,13 +2,14 @@ import type { Dictionary } from "./types";
 
 export const pt: Dictionary = {
   meta: {
-    title: "Rafael Vieira | Desenvolvedor back-end NestJS, UFBA, Salvador",
+    title: "Rafael Vieira | Desenvolvedor full-stack NestJS, UFBA, Salvador",
     description:
-      "Desenvolvedor back-end em Salvador (BA) e estudante de Sistemas de Informação na UFBA. APIs com NestJS e TypeScript. Pesquisador no Aries Lab (PIBIC/CNPq), autor do AriesLinter (SBES 2025).",
-    shortDescription: "Desenvolvedor back-end em NestJS e TypeScript. UFBA, Salvador (BA).",
+      "Desenvolvedor full-stack em Salvador (BA) e estudante de Sistemas de Informação na UFBA. APIs com NestJS e TypeScript. Pesquisador no Aries Lab (PIBIC/CNPq), autor do AriesLinter (SBES 2025).",
+    shortDescription: "Desenvolvedor full-stack com NestJS e TypeScript. UFBA, Salvador (BA).",
     siteName: "Rafael Vieira",
     keywords: [
       "Rafael Vieira",
+      "desenvolvedor full-stack",
       "desenvolvedor back-end",
       "NestJS",
       "TypeScript",
@@ -28,11 +29,11 @@ export const pt: Dictionary = {
     socialLabel: "Contato e redes",
     opensInNewTab: "abre em nova aba",
     privateProject: "Privado",
-    viewSource: "Ver código no GitHub",
+    viewSource: "abrir projeto",
     languageSwitch: { label: "Switch to English", href: "/en", text: "EN" },
   },
   sidebar: {
-    role: "Desenvolvedor back-end",
+    role: "Desenvolvedor full-stack",
     tagline: "Desenvolvo back-ends em NestJS e pesquiso como testar melhor o código que escrevo.",
     summary:
       "Estudante de Sistemas de Informação na UFBA, em Salvador. Diretor comercial da TITAN, empresa júnior de Engenharia da Computação.",
@@ -47,14 +48,14 @@ export const pt: Dictionary = {
   about: {
     title: "Sobre",
     paragraphs: [
-      "Sou estudante de Sistemas de Informação na [UFBA](https://www.ufba.br) e desenvolvedor back-end com foco em **NestJS, Node.js e TypeScript**. Trabalho principalmente no servidor (APIs RESTful, filas assíncronas, integração com serviços externos) e também entrego a interface em React quando o projeto exige.",
+      "Sou estudante de Sistemas de Informação na [UFBA](https://www.ufba.br) e desenvolvedor full-stack, com foco em **NestJS, Node.js e TypeScript** no back-end. Trabalho principalmente no servidor (APIs RESTful, filas assíncronas, integração com serviços externos) e entrego a interface em React e Next.js quando o projeto exige.",
       "Na pesquisa, integro o **Aries Lab** com bolsa PIBIC/CNPq. Lá desenvolvi o [AriesLinter](#projetos), ferramenta de análise estática que detecta test smells em Java, apresentada no **SBES 2025**, com menção honrosa no SBES 2026. Também estudo IA e LLMs e uso essas ferramentas no desenvolvimento do dia a dia.",
       "Na [TITAN](#experiencia), empresa júnior (uma empresa gerida por estudantes, com clientes), atuo em paralelo como desenvolvedor back-end de um SaaS e como diretor comercial. Essa combinação de código e gestão me ensinou a entender o problema do cliente antes de abrir o editor.",
     ],
     stats: [
       { value: "SBES 2025", label: "artigo publicado e apresentado" },
       { value: "17", label: "regras de test smells no AriesLinter" },
-      { value: "60+", label: "leads captados no funil em 2026" },
+      { value: "3h → 3min", label: "prospecção ativa no ERP da TITAN" },
     ],
   },
   experience: {
@@ -69,7 +70,7 @@ export const pt: Dictionary = {
         organization: "TITAN · Empresa júnior de Engenharia da Computação da UFBA",
         organizationHref: "https://titanjr.com.br",
         description:
-          "Desenvolvo o back-end do **NeoTributarIA**, SaaS de automação tributária com integração a APIs de IA, em Node.js, NestJS e TypeScript. Também construí o ERP interno da diretoria comercial (gestão de leads, carteira de clientes e agenda de follow-up), que substituiu planilhas e passou a dar ao time de vendas visão em tempo real do funil.",
+          "Desenvolvo o back-end do **NeoTributarIA**, SaaS de automação tributária com integração a APIs de IA, em Node.js, NestJS e TypeScript. Também construí o ERP interno da diretoria comercial (gestão de leads, carteira de clientes e agenda de follow-up), que substituiu planilhas, reduziu a prospecção ativa de cerca de 3 horas para 3 minutos e encurtou a reunião semanal de 1h30 para 30 minutos, sem perder informação.",
         tags: [
           { label: "NestJS", primary: true },
           { label: "Node.js" },
@@ -86,7 +87,7 @@ export const pt: Dictionary = {
         organizationHref: "https://titanjr.com.br",
         trajectory: "Trajetória: Consultor → Gerente → Diretor Comercial",
         description:
-          "Lidero a área comercial da empresa júnior. Reformulei o funil de vendas e as etapas de diagnóstico e fechamento, implementei um sistema de indicação e prospecção ativa e conduzi a reformulação da identidade visual e dos processos internos. Resultado: recorde de mais de 60 leads captados no funil em 2026.",
+          "Lidero a área comercial da empresa júnior. Reformulei o funil de vendas e as etapas de diagnóstico e fechamento, implementei um sistema de indicação e prospecção ativa e conduzi a reformulação da identidade visual e dos processos internos.",
         tags: [
           { label: "Liderança de equipe", primary: true },
           { label: "Gestão comercial" },
@@ -145,13 +146,14 @@ export const pt: Dictionary = {
         id: "panorama",
         year: "2025",
         name: "Panorama Marcos",
-        private: true,
+        href: "https://panorama.eduardofontana.dev/",
         description:
-          "Plataforma SaaS de mercado financeiro por assinatura: cotações tick a tick via WebSocket, chat entre investidores, resumo diário gerado por IA e calendário econômico. Microserviço em Go com Redis para os dados em tempo real e front-end em Next.js 16.",
+          "Plataforma SaaS de mercado financeiro por assinatura: cotações tick a tick via WebSocket, chat entre investidores, resumo diário gerado por IA e calendário econômico. Em uma equipe de 3 desenvolvedores, fui responsável por todas as frentes: o microserviço em Go com Redis para os dados em tempo real, o back-end em NestJS e o front-end em Next.js 16.",
         tags: [
           { label: "Go", primary: true },
           { label: "WebSocket" },
           { label: "Redis" },
+          { label: "NestJS" },
           { label: "Next.js" },
         ],
       },
@@ -159,7 +161,7 @@ export const pt: Dictionary = {
         id: "neotributaria",
         year: "2025",
         name: "NeoTributarIA",
-        private: true,
+        href: "https://neotributaria.com.br/",
         description:
           "SaaS desenvolvido na TITAN que usa APIs de IA para automatizar análises e obrigações fiscais. Back-end em NestJS e TypeScript, organizado em módulos.",
         tags: [
@@ -174,7 +176,7 @@ export const pt: Dictionary = {
         name: "ERP Comercial Titan",
         private: true,
         description:
-          "Sistema interno da diretoria comercial da TITAN. Substituiu planilhas por funil de leads visual, carteira de clientes, agenda de follow-up e dashboards em tempo real, e é usado pelo time no dia a dia.",
+          "Sistema interno da diretoria comercial da TITAN. Substituiu planilhas por funil de leads visual, carteira de clientes, agenda de follow-up e dashboards em tempo real, e é usado pelo time no dia a dia. A prospecção ativa e a geração de leads, antes feitas à mão em cerca de 3 horas, agora levam 3 minutos. A reunião semanal, antes confusa e com 1h30, dura 30 minutos sem perder informação.",
         tags: [
           { label: "React", primary: true },
           { label: "NestJS" },
