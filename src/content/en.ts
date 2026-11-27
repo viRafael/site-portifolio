@@ -52,11 +52,6 @@ export const en: Dictionary = {
       "In research, I am part of **Aries Lab** on a PIBIC/CNPq scholarship. There I built [AriesLinter](#projetos), a static analysis tool that detects test smells in Java, presented at **SBES 2025**, with an honorable mention at SBES 2026. I also study AI and LLMs and use them in my daily development.",
       "At [TITAN](#experiencia), a junior enterprise (a company run by students, with clients), I work both as the back-end developer of a SaaS and as commercial director. Mixing code and management taught me to understand the client's problem before opening the editor.",
     ],
-    stats: [
-      { value: "SBES 2025", label: "paper published and presented" },
-      { value: "17", label: "test smell rules in AriesLinter" },
-      { value: "3h → 3min", label: "active prospecting in the TITAN ERP" },
-    ],
   },
   experience: {
     title: "Experience",
@@ -87,7 +82,7 @@ export const en: Dictionary = {
         organizationHref: "https://titanjr.com.br",
         trajectory: "Path: Consultant → Manager → Commercial Director",
         description:
-          "I lead the commercial area of the junior enterprise. I redesigned the sales funnel and its diagnosis and closing stages, introduced a referral system and active prospecting, and led the redesign of the visual identity and internal processes.",
+          "I lead a team of 9 people in the commercial area of the junior enterprise, which hit a record in revenue. I redesigned the sales funnel and its diagnosis and closing stages, introduced a referral system and active prospecting, and led the redesign of the visual identity and internal processes.",
         tags: [
           { label: "Team leadership", primary: true },
           { label: "Sales management" },
@@ -127,24 +122,8 @@ export const en: Dictionary = {
     title: "Projects",
     items: [
       {
-        id: "arieslinter",
-        year: "2024",
-        name: "AriesLinter",
-        href: "https://github.com/viRafael/arieslinter",
-        badge: "SBES 2025",
-        featured: true,
-        description:
-          "Real-time linter with 17 rules that detects test smells in Java code, integrated with VS Code and IntelliJ and compatible with CI/CD pipelines. Paper *AriesLinter: Sniffing Test Smells Before They Happen* presented at **SBES 2025**, with the artifact on Zenodo.",
-        tags: [
-          { label: "Java", primary: true },
-          { label: "Checkstyle" },
-          { label: "VS Code extension" },
-          { label: "IntelliJ plugin" },
-        ],
-      },
-      {
         id: "panorama",
-        year: "2025",
+        year: "2026",
         name: "Panorama Marcos",
         href: "https://panorama.eduardofontana.dev/",
         description:
@@ -159,7 +138,7 @@ export const en: Dictionary = {
       },
       {
         id: "neotributaria",
-        year: "2025",
+        year: "2026",
         name: "NeoTributarIA",
         href: "https://neotributaria.com.br/",
         description:
@@ -168,7 +147,7 @@ export const en: Dictionary = {
       },
       {
         id: "erp",
-        year: "2025",
+        year: "2026",
         name: "TITAN Commercial ERP",
         private: true,
         description:
@@ -178,6 +157,21 @@ export const en: Dictionary = {
           { label: "NestJS" },
           { label: "Supabase" },
           { label: "PostgreSQL" },
+        ],
+      },
+      {
+        id: "arieslinter",
+        year: "2025",
+        name: "AriesLinter",
+        href: "https://github.com/viRafael/arieslinter",
+        badge: "SBES 2025",
+        description:
+          "Real-time linter with 17 rules that detects test smells in Java code, integrated with VS Code and IntelliJ and compatible with CI/CD pipelines. Paper *AriesLinter: Sniffing Test Smells Before They Happen* presented at **SBES 2025**, with the artifact on Zenodo.",
+        tags: [
+          { label: "Java", primary: true },
+          { label: "Checkstyle" },
+          { label: "VS Code extension" },
+          { label: "IntelliJ plugin" },
         ],
       },
       {

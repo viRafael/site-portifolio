@@ -52,11 +52,6 @@ export const pt: Dictionary = {
       "Na pesquisa, integro o **Aries Lab** com bolsa PIBIC/CNPq. Lá desenvolvi o [AriesLinter](#projetos), ferramenta de análise estática que detecta test smells em Java, apresentada no **SBES 2025**, com menção honrosa no SBES 2026. Também estudo IA e LLMs e uso essas ferramentas no desenvolvimento do dia a dia.",
       "Na [TITAN](#experiencia), empresa júnior (uma empresa gerida por estudantes, com clientes), atuo em paralelo como desenvolvedor back-end de um SaaS e como diretor comercial. Essa combinação de código e gestão me ensinou a entender o problema do cliente antes de abrir o editor.",
     ],
-    stats: [
-      { value: "SBES 2025", label: "artigo publicado e apresentado" },
-      { value: "17", label: "regras de test smells no AriesLinter" },
-      { value: "3h → 3min", label: "prospecção ativa no ERP da TITAN" },
-    ],
   },
   experience: {
     title: "Experiência",
@@ -87,7 +82,7 @@ export const pt: Dictionary = {
         organizationHref: "https://titanjr.com.br",
         trajectory: "Trajetória: Consultor → Gerente → Diretor Comercial",
         description:
-          "Lidero a área comercial da empresa júnior. Reformulei o funil de vendas e as etapas de diagnóstico e fechamento, implementei um sistema de indicação e prospecção ativa e conduzi a reformulação da identidade visual e dos processos internos.",
+          "Lidero uma equipe de 9 pessoas na área comercial da empresa júnior, que bateu recorde de faturamento. Reformulei o funil de vendas e as etapas de diagnóstico e fechamento, implementei um sistema de indicação e prospecção ativa e conduzi a reformulação da identidade visual e dos processos internos.",
         tags: [
           { label: "Liderança de equipe", primary: true },
           { label: "Gestão comercial" },
@@ -127,24 +122,8 @@ export const pt: Dictionary = {
     title: "Projetos",
     items: [
       {
-        id: "arieslinter",
-        year: "2024",
-        name: "AriesLinter",
-        href: "https://github.com/viRafael/arieslinter",
-        badge: "SBES 2025",
-        featured: true,
-        description:
-          "Linter em tempo real com 17 regras que detecta test smells em código Java, integrado a VS Code e IntelliJ e compatível com pipelines de CI/CD. Artigo *AriesLinter: Sniffing Test Smells Before They Happen* apresentado no **SBES 2025**, com artefato no Zenodo.",
-        tags: [
-          { label: "Java", primary: true },
-          { label: "Checkstyle" },
-          { label: "Extensão VS Code" },
-          { label: "Plugin IntelliJ" },
-        ],
-      },
-      {
         id: "panorama",
-        year: "2025",
+        year: "2026",
         name: "Panorama Marcos",
         href: "https://panorama.eduardofontana.dev/",
         description:
@@ -159,7 +138,7 @@ export const pt: Dictionary = {
       },
       {
         id: "neotributaria",
-        year: "2025",
+        year: "2026",
         name: "NeoTributarIA",
         href: "https://neotributaria.com.br/",
         description:
@@ -172,7 +151,7 @@ export const pt: Dictionary = {
       },
       {
         id: "erp",
-        year: "2025",
+        year: "2026",
         name: "ERP Comercial Titan",
         private: true,
         description:
@@ -182,6 +161,21 @@ export const pt: Dictionary = {
           { label: "NestJS" },
           { label: "Supabase" },
           { label: "PostgreSQL" },
+        ],
+      },
+      {
+        id: "arieslinter",
+        year: "2025",
+        name: "AriesLinter",
+        href: "https://github.com/viRafael/arieslinter",
+        badge: "SBES 2025",
+        description:
+          "Linter em tempo real com 17 regras que detecta test smells em código Java, integrado a VS Code e IntelliJ e compatível com pipelines de CI/CD. Artigo *AriesLinter: Sniffing Test Smells Before They Happen* apresentado no **SBES 2025**, com artefato no Zenodo.",
+        tags: [
+          { label: "Java", primary: true },
+          { label: "Checkstyle" },
+          { label: "Extensão VS Code" },
+          { label: "Plugin IntelliJ" },
         ],
       },
       {

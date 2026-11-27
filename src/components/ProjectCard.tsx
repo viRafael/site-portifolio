@@ -7,7 +7,7 @@ type Labels = { newTab: string; privateProject: string; viewSource: string };
 
 export function ProjectCard({ project, labels }: { project: Project; labels: Labels }) {
   return (
-    <li className={project.featured ? "entry featured" : "entry"}>
+    <li className="entry">
       <p className="entry-date">
         <time dateTime={project.year}>{project.year}</time>
       </p>

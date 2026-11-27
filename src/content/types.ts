@@ -28,7 +28,6 @@ export type Project = {
   name: string;
   href?: string;
   badge?: string;
-  featured?: boolean;
   private?: boolean;
   description: string;
   tags: Tag[];
@@ -62,7 +61,6 @@ export type Dictionary = {
   about: {
     title: string;
     paragraphs: string[];
-    stats: { value: string; label: string }[];
   };
   experience: { title: string; items: Experience[]; resumeLink: string };
   projects: { title: string; items: Project[] };

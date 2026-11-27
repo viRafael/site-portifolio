@@ -22,16 +22,15 @@ Inter (via `next/font`). Nome 40px/700, tagline 19px/500, títulos de entrada 16
 
 ## Componentes
 
-- **Entrada** (`.entry`): data na coluna de 100px e corpo ao lado. Usada em experiência e projetos. `.featured` marca o projeto principal com borda laranja à esquerda.
+- **Entrada** (`.entry`): data na coluna de 100px e corpo ao lado. Usada em experiência e projetos, todas com o mesmo peso visual.
 - **Chip**: `.chip` (laranja) para a tecnologia principal, `.chip.neutral` para as demais. No máximo 4 por item.
 - **Badge**: contorno laranja, para reconhecimentos (SBES 2025, CNPq).
-- **CTA**: botão primário laranja e secundário com borda. Alvo mínimo de 44px.
-- **Números** (`.stats`): três fatos verificáveis do portfólio.
+- **CTA**: botão primário laranja e secundário com borda, no fim da lateral. Alvo mínimo de 44px.
 
 ## Interação e acessibilidade
 
 - Anel de foco laranja (`:focus-visible`) e link "Pular para o conteúdo".
 - Hovers só em dispositivos com mouse (`@media (hover: hover)`).
 - `prefers-reduced-motion` desliga o scroll suave, as transições e o brilho do cursor.
-- O brilho do cursor só existe com mouse, e se move por `transform`.
+- O brilho do cursor (1000px, laranja a 18%) só existe com mouse, e se move por `transform`.
 - No celular a lateral vira cabeçalho e a navegação fica em linha.

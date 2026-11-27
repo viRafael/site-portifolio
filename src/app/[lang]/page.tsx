@@ -68,14 +68,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 </p>
               ))}
             </div>
-            <dl className="stats">
-              {about.stats.map((s) => (
-                <div key={s.value} className="stat">
-                  <dt>{s.label}</dt>
-                  <dd>{s.value}</dd>
-                </div>
-              ))}
-            </dl>
           </section>
 
           <section id="experiencia" aria-labelledby="experiencia-titulo">
@@ -87,15 +79,17 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
                 <ExperienceEntry key={item.id} item={item} newTabLabel={ui.opensInNewTab} />
               ))}
             </ol>
-            <a
-              href={sidebar.resume.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="resume-link"
-            >
-              {experience.resumeLink}
-              <span className="sr-only"> ({ui.opensInNewTab})</span>
-            </a>
+            <div className="resume-row">
+              <a
+                href={sidebar.resume.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="resume-link"
+              >
+                {experience.resumeLink}
+                <span className="sr-only"> ({ui.opensInNewTab})</span>
+              </a>
+            </div>
           </section>
 
           <section id="projetos" aria-labelledby="projetos-titulo">

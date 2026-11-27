@@ -88,12 +88,17 @@ a:hover {
   position: fixed;
   top: 0;
   left: 0;
-  width: 600px;
-  height: 600px;
+  width: 1000px;
+  height: 1000px;
   z-index: 0;
   opacity: 0;
   transform: translate3d(-999px, -999px, 0);
-  background: radial-gradient(circle, rgba(255, 72, 0, 0.07) 0%, transparent 70%);
+  background: radial-gradient(
+    circle,
+    rgba(255, 72, 0, 0.18) 0%,
+    rgba(255, 72, 0, 0.06) 40%,
+    transparent 70%
+  );
   transition: opacity 0.4s ease;
   will-change: transform;
 }
@@ -204,7 +209,6 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 32px;
 }
 
 .cta {
@@ -255,6 +259,12 @@ nav {
 
 /* ── Redes e idioma ── */
 .left-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -353,37 +363,6 @@ section {
   text-decoration-color: var(--orange);
 }
 
-/* ── Números ── */
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 32px;
-}
-.stat {
-  display: flex;
-  flex-direction: column-reverse;
-  justify-content: flex-end;
-  gap: 4px;
-  padding: 16px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
-}
-.stat dd {
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  line-height: 1.1;
-  color: var(--heading);
-  font-variant-numeric: tabular-nums;
-}
-.stat dt {
-  font-size: 12px;
-  line-height: 1.4;
-  color: var(--muted);
-}
-
 /* ── Entradas (experiência e projetos) ── */
 .entry-list {
   display: flex;
@@ -401,11 +380,6 @@ section {
   transition:
     background 0.2s ease,
     border-color 0.2s ease;
-}
-
-.entry.featured {
-  background: linear-gradient(var(--orange-bg), var(--orange-bg)), var(--surface);
-  border-color: rgba(255, 72, 0, 0.4);
 }
 
 .entry-date {
@@ -433,9 +407,6 @@ section {
   align-items: center;
   flex-wrap: wrap;
   gap: 4px 8px;
-}
-.featured .entry-title {
-  font-size: 18px;
 }
 
 .title-link {
@@ -520,6 +491,11 @@ section {
   color: var(--orange);
 }
 
+.resume-row {
+  display: flex;
+  justify-content: flex-end;
+}
+
 .resume-link {
   display: inline-flex;
   align-items: center;
@@ -598,22 +574,11 @@ section {
     color: var(--orange);
   }
 
-  .cta-row {
-    margin-top: 12px;
-  }
   .right {
     padding: 32px 0 80px;
   }
   section {
     margin-bottom: 56px;
-  }
-  .stats {
-    grid-template-columns: 1fr;
-  }
-  .stat {
-    flex-direction: row-reverse;
-    justify-content: space-between;
-    align-items: center;
   }
   .entry {
     grid-template-columns: 1fr;

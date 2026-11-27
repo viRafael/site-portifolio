@@ -47,7 +47,7 @@ export function Effects() {
       if (raf) return;
       raf = requestAnimationFrame(() => {
         raf = 0;
-        if (glow) glow.style.transform = `translate3d(${x - 300}px, ${y - 300}px, 0)`;
+        if (glow) glow.style.transform = `translate3d(${x - 500}px, ${y - 500}px, 0)`;
       });
     };
     const show = () => glow && (glow.style.opacity = "1");

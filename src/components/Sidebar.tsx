@@ -25,7 +25,9 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
             </a>
           ))}
         </nav>
+      </div>
 
+      <div className="left-bottom">
         <div className="cta-row">
           <a
             className="cta primary"
@@ -45,44 +47,43 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
         <p className="email-line">
           <a href={`mailto:${site.email}`}>{site.email}</a>
         </p>
-      </div>
-
-      <div className="left-bottom">
-        <ul className="socials" aria-label={ui.socialLabel}>
-          <li>
-            <a
-              href={site.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`GitHub (${ui.opensInNewTab})`}
-            >
-              <GitHubIcon />
-            </a>
-          </li>
-          <li>
-            <a
-              href={site.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`LinkedIn (${ui.opensInNewTab})`}
-            >
-              <LinkedInIcon />
-            </a>
-          </li>
-          <li>
-            <a href={`mailto:${site.email}`} aria-label={site.email}>
-              <MailIcon />
-            </a>
-          </li>
-        </ul>
-        <Link
-          className="lang-switch"
-          href={ui.languageSwitch.href}
-          hrefLang={ui.languageSwitch.text.toLowerCase()}
-          aria-label={ui.languageSwitch.label}
-        >
-          {ui.languageSwitch.text}
-        </Link>
+        <div className="social-row">
+          <ul className="socials" aria-label={ui.socialLabel}>
+            <li>
+              <a
+                href={site.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`GitHub (${ui.opensInNewTab})`}
+              >
+                <GitHubIcon />
+              </a>
+            </li>
+            <li>
+              <a
+                href={site.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`LinkedIn (${ui.opensInNewTab})`}
+              >
+                <LinkedInIcon />
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${site.email}`} aria-label={site.email}>
+                <MailIcon />
+              </a>
+            </li>
+          </ul>
+          <Link
+            className="lang-switch"
+            href={ui.languageSwitch.href}
+            hrefLang={ui.languageSwitch.text.toLowerCase()}
+            aria-label={ui.languageSwitch.label}
+          >
+            {ui.languageSwitch.text}
+          </Link>
+        </div>
       </div>
     </header>
   );
