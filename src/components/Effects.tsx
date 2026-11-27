@@ -9,11 +9,17 @@ export function Effects() {
     const items = new Map(
       SECTIONS.map((id) => [id, document.querySelector(`.nav-item[href="#${id}"]`)]),
     );
+    const setActive = (id: string) =>
+      items.forEach((el, key) => {
+        el?.classList.toggle("active", key === id);
+        if (key === id) el?.setAttribute("aria-current", "true");
+        else el?.removeAttribute("aria-current");
+      });
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
-          if (!e.isIntersecting) return;
-          items.forEach((el, id) => el?.classList.toggle("active", id === e.target.id));
+          if (e.isIntersecting) setActive(e.target.id);
         });
       },
       { rootMargin: "-20% 0px -60% 0px", threshold: 0 },
@@ -23,19 +29,46 @@ export function Effects() {
       if (el) observer.observe(el);
     });
 
-    const glow = document.getElementById("cursor-glow");
-    const move = (e: MouseEvent) => {
-      glow?.style.setProperty("--cx", e.clientX + "px");
-      glow?.style.setProperty("--cy", e.clientY + "px");
+    const onScroll = () => {
+      const atBottom = window.innerHeight + window.scrollY >= document.body.scrollHeight - 4;
+      if (atBottom) setActive(SECTIONS[SECTIONS.length - 1]);
     };
-    const leave = () => glow?.style.setProperty("--cx", "-999px");
-    document.addEventListener("mousemove", move);
-    document.addEventListener("mouseleave", leave);
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    const glow = document.getElementById("cursor-glow");
+    const fine = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let raf = 0;
+    let x = 0;
+    let y = 0;
+    const move = (e: PointerEvent) => {
+      x = e.clientX;
+      y = e.clientY;
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        if (glow) glow.style.transform = `translate3d(${x - 300}px, ${y - 300}px, 0)`;
+      });
+    };
+    const show = () => glow && (glow.style.opacity = "1");
+    const hide = () => glow && (glow.style.opacity = "0");
+    const root = document.documentElement;
+    const glowEnabled = glow && fine.matches && !reduce.matches;
+    if (glowEnabled) {
+      window.addEventListener("pointermove", move, { passive: true });
+      root.addEventListener("mouseenter", show);
+      root.addEventListener("mouseleave", hide);
+    }
 
     return () => {
       observer.disconnect();
-      document.removeEventListener("mousemove", move);
-      document.removeEventListener("mouseleave", leave);
+      window.removeEventListener("scroll", onScroll);
+      if (glowEnabled) {
+        cancelAnimationFrame(raf);
+        window.removeEventListener("pointermove", move);
+        root.removeEventListener("mouseenter", show);
+        root.removeEventListener("mouseleave", hide);
+      }
     };
   }, []);
 
