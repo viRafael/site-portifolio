@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { site } from "@/content/site";
 import type { Dictionary } from "@/content/types";
-import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "./Icons";
+import { GitHubIcon, LinkedInIcon, MailIcon } from "./Icons";
 
 export function Sidebar({ dict }: { dict: Dictionary }) {
   const { sidebar, nav, ui } = dict;
@@ -28,18 +28,6 @@ export function Sidebar({ dict }: { dict: Dictionary }) {
       </div>
 
       <div className="left-bottom">
-        <div className="cta-row">
-          <a
-            className="cta primary"
-            href={sidebar.resume.href}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <DownloadIcon />
-            {sidebar.resume.label}
-            <span className="sr-only"> (PDF, {ui.opensInNewTab})</span>
-          </a>
-        </div>
         <div className="social-row">
           <ul className="socials" aria-label={ui.socialLabel}>
             <li>

@@ -37,7 +37,7 @@ export const pt: Dictionary = {
     tagline: "Desenvolvo back-ends em NestJS e pesquiso como testar melhor o código que escrevo.",
     summary:
       "Estudante de Sistemas de Informação na UFBA, em Salvador. Diretor comercial da TITAN, empresa júnior de Engenharia da Computação.",
-    resume: { label: "Baixar currículo", href: "/curriculo-portugues.pdf" },
+    resume: { href: "/curriculo-portugues.pdf" },
   },
   nav: [
     { id: "sobre", label: "Sobre" },

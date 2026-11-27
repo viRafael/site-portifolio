@@ -37,7 +37,7 @@ export const en: Dictionary = {
     tagline: "I build back-ends in NestJS and research how to test the code I write better.",
     summary:
       "Information Systems student at UFBA, in Salvador, Brazil. Commercial director at TITAN, a student-run computer engineering consultancy.",
-    resume: { label: "Download resume", href: "/curriculo-ingles.pdf" },
+    resume: { href: "/curriculo-ingles.pdf" },
   },
   nav: [
     { id: "sobre", label: "About" },

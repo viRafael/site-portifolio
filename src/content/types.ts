@@ -54,7 +54,7 @@ export type Dictionary = {
     role: string;
     tagline: string;
     summary: string;
-    resume: { label: string; href: string };
+    resume: { href: string };
   };
   nav: { id: "sobre" | "experiencia" | "projetos"; label: string }[];
   about: {

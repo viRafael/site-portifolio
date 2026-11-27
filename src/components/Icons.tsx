@@ -54,23 +54,3 @@ export function ExternalIcon({ size = 13 }: IconProps) {
     </svg>
   );
 }
-
-export function DownloadIcon({ size = 14 }: IconProps) {
-  return (
-    <svg
-      {...base}
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    >
-      <path d="M12 3v12" />
-      <path d="M7 11l5 5 5-5" />
-      <path d="M4 21h16" />
-    </svg>
-  );
-}

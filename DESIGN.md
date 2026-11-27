@@ -25,7 +25,6 @@ Inter (via `next/font`). Nome 40px/700, tagline 19px/500, títulos de entrada 16
 - **Entrada** (`.entry`): data na coluna de 100px e corpo ao lado. Usada em experiência e projetos, todas com o mesmo peso visual.
 - **Chip**: `.chip` (laranja) para a tecnologia principal, `.chip.neutral` para as demais. No máximo 4 por item.
 - **Badge**: contorno laranja, para reconhecimentos (SBES 2025, CNPq).
-- **CTA**: botão primário laranja (currículo), no fim da lateral. Alvo mínimo de 44px.
 
 ## Interação e acessibilidade
 
